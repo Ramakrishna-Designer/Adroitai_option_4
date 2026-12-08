@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://adroit-ai-v2-emerald-copper.appreciativegame128.chatgpt.site/sitemap.xml
