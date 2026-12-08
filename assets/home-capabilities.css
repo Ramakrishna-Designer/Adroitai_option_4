@@ -66,11 +66,11 @@
 .hero .architecture-fallback img{width:100%;height:auto;max-height:100%;object-fit:contain}
 @media(max-width:767px){.hero .architecture-fallback{inset:0}}
 /* Full-width photographic homepage hero */
-.hero .hero-background{position:absolute;inset:0;z-index:-2}
-.hero .hero-background img{width:100%;height:100%;display:block;object-fit:cover;object-position:center}
+.hero .hero-background{position:absolute;inset:99px 0 0;z-index:-2;background:#071713}
+.hero .hero-background img{width:100%;height:100%;display:block;object-fit:cover;object-position:60% center}
 .hero .hero-atmosphere{z-index:-1;background:linear-gradient(90deg,rgba(4,24,17,.91) 0%,rgba(4,24,17,.77) 40%,rgba(4,24,17,.20) 100%)}
-.hero .hero-container{min-height:760px;padding-top:100px}
-.hero .hero-editorial{width:min(60%,680px);padding-bottom:120px}
+.hero .hero-container{min-height:690px;padding-top:65px}
+.hero .hero-editorial{width:min(60%,680px);padding-bottom:100px}
 .hero .hero-eyebrow,.hero .hero-description,.hero h1,.hero h1 .hero-second,.hero .hero-second em{color:#f8f5ec}
 .hero h1 .serif-line{color:#e4b997}
 .hero .hero-actions .button-dark{background:#d4ad8d;border-color:#d4ad8d;color:#10251d}
@@ -78,8 +78,9 @@
 .hero .hero-actions .button-line{color:#fff;border-color:#f8f5ec}
 .hero .hero-baseline{color:#e0eae2;border-color:#ffffff55}
 .hero .hero-baseline a,.hero .hero-baseline button{color:#f8f5ec}
-@media(max-width:991px){.hero .hero-container{min-height:680px;padding-top:80px}.hero .hero-editorial{width:min(75%,620px)}}
-@media(max-width:767px){.hero .hero-background img{object-position:55% center}.hero .hero-atmosphere{background:linear-gradient(90deg,rgba(4,24,17,.90),rgba(4,24,17,.58))}.hero .hero-container{min-height:660px;padding-top:55px;padding-bottom:110px}.hero .hero-editorial{width:100%;padding-bottom:0}}
+@media(max-width:991px){.hero .hero-background{top:78px}.hero .hero-background img{object-fit:contain;object-position:center top}.hero .hero-atmosphere{background:linear-gradient(180deg,rgba(4,24,17,.30),#071713 75%),linear-gradient(90deg,rgba(4,24,17,.86),rgba(4,24,17,.25))}.hero .hero-container{min-height:620px;padding-top:60px}.hero .hero-editorial{width:min(75%,620px)}}
+@media(max-width:767px){.hero .hero-background img{object-position:center top}.hero .hero-atmosphere{background:linear-gradient(180deg,rgba(4,24,17,.48),#071713 65%),linear-gradient(90deg,rgba(4,24,17,.78),rgba(4,24,17,.25))}.hero .hero-container{min-height:600px;padding-top:45px;padding-bottom:95px}.hero .hero-editorial{width:100%;padding-bottom:0}}
+@media(max-width:575px){.hero .hero-background{top:73px}}
 /* Center industry cards without carousel navigation. */
 .industry-section .industry-gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;width:min(100% - 76px,1244px);margin-inline:auto;padding:0;overflow:visible}
 .industry-section .industry-panel{width:100%;min-width:0;height:400px}
