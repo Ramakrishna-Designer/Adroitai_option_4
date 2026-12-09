@@ -87,3 +87,45 @@
 @media(max-width:991px){.industry-section .industry-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:767px){.industry-section .industry-gallery{width:calc(100% - 46px);gap:16px}.industry-section .industry-panel{height:340px}}
 @media(max-width:500px){.industry-section .industry-gallery{grid-template-columns:1fr;max-width:380px}.industry-section .industry-panel{height:340px}}
+
+/* IT consulting on the home page */
+.home-it-section{padding:110px 0;background:#102e24;color:#f8f5ec}
+.home-it-intro{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.7fr);gap:clamp(35px,7vw,110px);align-items:end;margin-bottom:64px}
+.home-it-kicker,.home-it-services article>span{display:block;font-family:'Space Grotesk',sans-serif;font-size:.67rem;font-weight:600;letter-spacing:.15em;color:#d7ae91}
+.home-it-intro h2{max-width:720px;margin:22px 0 0;font-size:clamp(2.8rem,4.5vw,4.7rem);line-height:1.08;letter-spacing:-.045em;color:#f8f5ec}
+.home-it-intro h2 em{font-family:'DM Serif Display',serif;font-weight:400;color:#ddb398}
+.home-it-intro p{max-width:440px;margin:0 0 23px;color:#d1ded4;font-size:.98rem;line-height:1.85}
+.home-it-link,.home-it-services a{display:inline-block;color:#f0c8aa;font-weight:600;text-decoration:none;border-bottom:1px solid #b98d71;padding-bottom:6px}
+.home-it-link{font-size:.85rem}.home-it-link span,.home-it-services a span{margin-left:7px}
+.home-it-link:hover,.home-it-services a:hover{color:#fff;border-color:#fff}
+.home-it-link:focus-visible,.home-it-services a:focus-visible{outline:2px solid #f0c8aa;outline-offset:5px}
+.home-it-services{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid #ffffff38}
+.home-it-services article{display:flex;flex-direction:column;align-items:flex-start;min-width:0;padding:28px 24px 0;border-right:1px solid #ffffff30}
+.home-it-services article:first-child{padding-left:0}.home-it-services article:last-child{padding-right:0;border-right:0}
+.home-it-services h3{font-size:1.45rem;line-height:1.2;letter-spacing:-.025em;color:#fff;margin:24px 0 14px}
+.home-it-services p{font-size:.9rem;line-height:1.8;color:#c9dbcf;margin:0 0 24px}
+.home-it-services a{font-size:.76rem;margin-top:auto}
+@media(max-width:991px){.home-it-services{grid-template-columns:repeat(2,minmax(0,1fr))}.home-it-services article{padding:28px 24px 28px 0;border-bottom:1px solid #ffffff30}.home-it-services article:nth-child(even){padding-left:24px;padding-right:0;border-right:0}.home-it-services article:nth-child(odd){padding-left:0}}
+@media(max-width:767px){.home-it-section{padding:75px 0}.home-it-intro{grid-template-columns:1fr;gap:24px;margin-bottom:38px}.home-it-intro h2{font-size:clamp(2.5rem,8vw,3.5rem)}.home-it-services{grid-template-columns:1fr}.home-it-services article,.home-it-services article:nth-child(even){padding:25px 0;border-right:0}.home-it-services h3{margin:16px 0 10px}}
+
+/* Three consulting perspectives on the home page. */
+@media(min-width:992px){.home-it-services{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+/* Place the journey markers directly on the wave. */
+@media(min-width:768px){
+ .journey-section .journey{grid-template-columns:repeat(5,minmax(0,1fr));gap:0;min-height:0;padding-top:165px}
+ .journey-section .journey-path{top:0;height:140px}
+ .journey-section .journey-stop,.journey-section .journey-stop:nth-of-type(even){transform:none;text-align:center;padding:0 14px}
+ .journey-section .journey-dot{top:-69.5px;left:50%;transform:translateX(-50%)}
+ .journey-section .journey-stop:nth-of-type(even) .journey-dot{top:-129.5px}
+}
+
+/* A clear wave and markers for the journey. */
+.journey-section .journey-path .path-base{stroke:#95b4a2;stroke-width:2;opacity:.45}
+.journey-section .journey-path .path-progress{stroke:#e3b48d;stroke-width:2.5}
+.journey-section .journey-dot{width:13px;height:13px;background:#dba778;border:2px solid #f2d2b4;box-shadow:0 0 0 6px #d5ab8720,0 0 18px #d5ab8740}
+@media(min-width:768px){
+ .journey-section .journey-dot{top:-141.5px}
+ .journey-section .journey-stop:nth-of-type(even) .journey-dot{top:-61.5px}
+}
+@media(max-width:767px){.journey-section .journey-dot{left:-34px;top:6px}}

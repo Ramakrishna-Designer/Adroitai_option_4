@@ -38,3 +38,6 @@ html.js .reveal-text{clip-path:none;transform:none}html.js .reveal-text.in-view{
 .mega-overview:hover{color:var(--copper)}
 .mega-overview:focus-visible{outline:2px solid var(--copper);outline-offset:3px}
 .mega-overview{margin:0 26px;padding:12px 0 17px;border-top:0;border-bottom:1px solid var(--line)}
+
+/* Center the copyright consistently across screen sizes. */
+.footer-bottom{justify-content:center;align-items:center;text-align:center;font-size:.8rem;padding-block:12px}
